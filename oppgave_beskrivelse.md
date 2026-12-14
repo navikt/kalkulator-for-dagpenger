@@ -4,9 +4,9 @@ Gratulerer med å bli kalt inn til intervju hos oss i Nav, nå ønsker vi å bli
 du jobber og reflekterer over kode. I denne oppgaven vil du bli gitt en eksisterende kodebase for en dagpenger kalkulator som du skal
 jobbe videre med. Vi anbefaler å bli bedre kjent med den eksisterende kodebasen før du hopper rett ut i kodingen 😄💻
 
-Kodebasen for [dagpenger kalkulatoren finner du her](https://github.com/navikt/dagpenger-kalkulator).
+Kodebasen for [dagpenger kalkulatoren finner du her](https://github.com/navikt/kalkulator-for-dagpenger).
 
-Du kan lese mer [om hvordan kalkulatoren fungerer her](https://github.com/navikt/dagpenger-kalkulator/blob/main/README.md).
+Du kan lese mer [om hvordan kalkulatoren fungerer her](https://github.com/navikt/kalkulator-for-dagpenger/blob/main/README.md).
 
 Du leverer inn din besvarelse på oppgaven ved å publisere den i et GitHub repository og legger til følgende
 brukere som collaborators:
