@@ -1,7 +1,7 @@
 # Velkommen til kode-oppgave hos oss i Nav Teknologi!
 
-Gratuler med å bli kalt inn til intervju hos oss i Nav, nå ønsker vi å bli litt bedre kjent med hvordan
-du jobber og reflekter over kode. I denne oppgaven vil du bli gitt en eksisterende kodebase for en dagpenger kalkulator som du skal
+Gratulerer med å bli kalt inn til intervju hos oss i Nav, nå ønsker vi å bli litt bedre kjent med hvordan
+du jobber og reflekterer over kode. I denne oppgaven vil du bli gitt en eksisterende kodebase for en dagpenger kalkulator som du skal
 jobbe videre med. Vi anbefaler å bli bedre kjent med den eksisterende kodebasen før du hopper rett ut i kodingen 😄💻
 
 Kodebasen for [dagpenger kalkulatoren finner du her](https://github.com/navikt/dagpenger-kalkulator).
@@ -25,11 +25,11 @@ at alt kalkulatoren gjør er å printe til terminalen.
 
 Tenk på modelleringen, og vær forberedt på å forklare hva du har tenkt på intervjuet.
 
-Det er også ikke et krav om å klare å implementere alt i løpet av fristen til i oppgaven. Hvis du 
+Det er heller ikke et krav om å klare å implementere alt i løpet av fristen til oppgaven. Hvis du 
 ikke blir ferdig kan du godt bare skrive ned hva du ville ha gjort annerledes og presentere dette på intervjuet.
 
 ### Del 1
-Dagpenger kalkulatoren er laget av en kollega som liker å ta snarveier, noe som kode-kvaliteten reflekter. Første
+Dagpenger kalkulatoren er laget av en kollega som liker å ta snarveier, noe som kode-kvaliteten reflekterer. Første
 oppgave blir da å rydde opp i koden for å enklere kunne videreutvkle den.
 
 ### Del 2
